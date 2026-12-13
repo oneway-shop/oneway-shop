@@ -37,9 +37,10 @@
     <a class="chip" href="https://wa.me/201145241274" target="_blank" rel="noopener" aria-label="تواصل معنا على واتساب">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.2" r="3.4"/><path d="M5.2 19.6c.5-3.4 3.4-5.4 6.8-5.4s6.3 2 6.8 5.4"/></svg>
     </a>
-    <a class="chip" href="#collection" aria-label="شوف المجموعة">
+    <button class="chip chip--cart" type="button" id="cartOpen" aria-label="السلة">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.6 8.4h14.8l-1 11.2H5.6z"/><path d="M8.8 8.4V7a3.2 3.2 0 0 1 6.4 0v1.4"/></svg>
-    </a>
+      <span class="chip__count" id="cartCount" hidden>0</span>
+    </button>
   </div>
 </header>
 
@@ -71,74 +72,14 @@
 
     <div class="group" id="hoodies">
       <h3 class="group__title">هوديز</h3>
-      <div class="grid">
-      <article class="card" role="button" tabindex="0" data-product="hoodie-burgundy">
+      <div class="grid grid--single">
+      <article class="card" role="button" tabindex="0" data-product="hoodie">
         <div class="card__media">
-          <img class="card__img" src="assets/img/burgundy-hoodie.webp" alt="هودي Oneway برجندي" loading="lazy" width="760" height="977">
+          <img class="card__img" src="assets/img/white-hoodie.webp" alt="هودي Oneway بيكابوش" loading="lazy" width="760" height="1019">
         </div>
         <div class="card__info">
           <div class="card__text">
-            <h3 class="card__name">هودي برجندي</h3>
-            <p class="card__desc">بكابوش وربطة وجيب أمامي كبير</p>
-          </div>
-          <span class="price"><b>550</b><span class="price__cur">ج.م</span><svg class="price__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5.5"/><path d="M11 5.8 4.8 12l6.2 6.2"/></svg></span>
-        </div>
-      </article>
-      <article class="card" role="button" tabindex="0" data-product="hoodie-black">
-        <div class="card__media">
-          <img class="card__img" src="assets/img/black-hoodie.webp" alt="هودي Oneway أسود" loading="lazy" width="760" height="1002">
-        </div>
-        <div class="card__info">
-          <div class="card__text">
-            <h3 class="card__name">هودي أسود</h3>
-            <p class="card__desc">بكابوش وربطة وجيب أمامي كبير</p>
-          </div>
-          <span class="price"><b>550</b><span class="price__cur">ج.م</span><svg class="price__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5.5"/><path d="M11 5.8 4.8 12l6.2 6.2"/></svg></span>
-        </div>
-      </article>
-      <article class="card" role="button" tabindex="0" data-product="hoodie-white">
-        <div class="card__media">
-          <img class="card__img" src="assets/img/white-hoodie.webp" alt="هودي Oneway أبيض" loading="lazy" width="760" height="1019">
-        </div>
-        <div class="card__info">
-          <div class="card__text">
-            <h3 class="card__name">هودي أبيض</h3>
-            <p class="card__desc">بكابوش وربطة وجيب أمامي كبير</p>
-          </div>
-          <span class="price"><b>550</b><span class="price__cur">ج.م</span><svg class="price__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5.5"/><path d="M11 5.8 4.8 12l6.2 6.2"/></svg></span>
-        </div>
-      </article>
-      <article class="card" role="button" tabindex="0" data-product="hoodie-navy">
-        <div class="card__media">
-          <img class="card__img" src="assets/img/navy-hoodie.webp" alt="هودي Oneway كحلي" loading="lazy" width="760" height="911">
-        </div>
-        <div class="card__info">
-          <div class="card__text">
-            <h3 class="card__name">هودي كحلي</h3>
-            <p class="card__desc">بكابوش وربطة وجيب أمامي كبير</p>
-          </div>
-          <span class="price"><b>550</b><span class="price__cur">ج.م</span><svg class="price__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5.5"/><path d="M11 5.8 4.8 12l6.2 6.2"/></svg></span>
-        </div>
-      </article>
-      <article class="card" role="button" tabindex="0" data-product="hoodie-purple">
-        <div class="card__media">
-          <img class="card__img" src="assets/img/purple-hoodie.webp" alt="هودي Oneway بنفسجي" loading="lazy" width="760" height="966">
-        </div>
-        <div class="card__info">
-          <div class="card__text">
-            <h3 class="card__name">هودي بنفسجي</h3>
-            <p class="card__desc">بكابوش وربطة وجيب أمامي كبير</p>
-          </div>
-          <span class="price"><b>550</b><span class="price__cur">ج.م</span><svg class="price__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5.5"/><path d="M11 5.8 4.8 12l6.2 6.2"/></svg></span>
-        </div>
-      </article>
-      <article class="card" role="button" tabindex="0" data-product="hoodie-brown">
-        <div class="card__media">
-          <img class="card__img" src="assets/img/brown-hoodie.webp" alt="هودي Oneway شانيه (بني)" loading="lazy" width="760" height="1044">
-        </div>
-        <div class="card__info">
-          <div class="card__text">
-            <h3 class="card__name">هودي شانيه</h3>
+            <h3 class="card__name">هودي بيكابوش</h3>
             <p class="card__desc">بكابوش وربطة وجيب أمامي كبير</p>
           </div>
           <span class="price"><b>550</b><span class="price__cur">ج.م</span><svg class="price__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5.5"/><path d="M11 5.8 4.8 12l6.2 6.2"/></svg></span>
@@ -263,8 +204,30 @@
     </div>
 
     <div class="sheet__foot">
-      <a class="btn btn--solid sheet__cta" id="sheetCta" href="https://wa.me/201145241274" target="_blank" rel="noopener">اختار المقاس</a>
+      <button class="btn btn--solid sheet__cta" type="button" id="sheetAdd" aria-disabled="true">ضيف للسلة</button>
+      <a class="btn btn--ghost sheet__cta2" id="sheetCta" href="https://wa.me/201145241274" target="_blank" rel="noopener">اطلب على واتساب</a>
       <p class="sheet__note">الطباعة (اسم أو لوجو) بـ 50 ج.م زيادة — اكتبها في رسالة الواتساب.</p>
+    </div>
+  </div>
+</div>
+
+
+<div class="sheet cart" id="cart" hidden>
+  <div class="sheet__scrim" data-cart-close></div>
+  <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+    <button class="sheet__close" type="button" data-cart-close aria-label="اقفل">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="cart__head">
+      <h2 class="sheet__title" id="cartTitle">السلة</h2>
+      <p class="cart__empty" id="cartEmpty">السلة فاضية. اختار لون ومقاس وضيف القطعة.</p>
+    </div>
+    <ul class="cart__list" id="cartList"></ul>
+    <div class="cart__foot" id="cartFoot" hidden>
+      <p class="cart__total">الإجمالي: <b id="cartTotal">0</b> <span>ج.م</span></p>
+      <a class="btn btn--solid sheet__cta" id="cartOrder" href="https://wa.me/201145241274" target="_blank" rel="noopener">اطلب السلة على واتساب</a>
+      <button class="cart__clear" type="button" id="cartClear">فضّي السلة</button>
+      <p class="sheet__note">بنأكد التوصيل والدفع على واتساب قبل الشحن.</p>
     </div>
   </div>
 </div>
